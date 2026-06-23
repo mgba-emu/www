@@ -76,6 +76,9 @@ platforms:
   ubuntu64-questing:
     readable: "Ubuntu (25.10, 64-bit)"
     active: True
+  ubuntu64-resolute:
+    readable: "Ubuntu (26.04, 64-bit)"
+    active: True
   switch:
     readable: "Switch"
     active: True
@@ -125,6 +128,7 @@ categories:
   - ubuntu64-oracular
   - ubuntu64-plucky
   - ubuntu64-questing
+  - ubuntu64-resolute
 - name: "Homebrew"
   platforms:
   - switch
