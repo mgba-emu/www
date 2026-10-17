@@ -72,12 +72,13 @@ platforms:
     readable: "Ubuntu (24.10, 64-bit)"
   ubuntu64-plucky:
     readable: "Ubuntu (25.04, 64-bit)"
-    active: True
   ubuntu64-questing:
     readable: "Ubuntu (25.10, 64-bit)"
-    active: True
   ubuntu64-resolute:
     readable: "Ubuntu (26.04, 64-bit)"
+    active: True
+  ubuntu64-stonking:
+    readable: "Ubuntu (26.10, 64-bit)"
     active: True
   switch:
     readable: "Switch"
