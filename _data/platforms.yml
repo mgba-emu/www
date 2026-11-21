@@ -13,10 +13,11 @@ platforms:
     active: True
   osx:
     readable: "macOS (legacy)"
-    active: True
   macos:
     readable: "macOS (modern)"
     active: True
+  android:
+    readable: "Android"
   appimage-x86:
     readable: "Linux (AppImage, 32-bit)"
   appimage-x64:
@@ -92,6 +93,8 @@ platforms:
   wii:
     readable: "Wii"
     active: True
+  wiiu:
+    readable: "Wii U"
   wasm:
     readable: "WebAssembly"
 categories:
@@ -130,9 +133,11 @@ categories:
   - ubuntu64-plucky
   - ubuntu64-questing
   - ubuntu64-resolute
+  - ubuntu64-stonking
 - name: "Homebrew"
   platforms:
   - switch
   - 3ds
   - vita
   - wii
+  - wiiu
