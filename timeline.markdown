@@ -303,12 +303,12 @@ While mGBA has only been out for a relatively short time, it has a long history.
 	<aside class="tl-date">8 March 2025</aside>
 	mGBA 0.10.5
 </dt>
-<dt class="tl-future" id="IN+THE+FUTURE">
-	<aside class="tl-date">ETA Early 2026</aside>
+<dt>
+	<aside class="tl-date">23 December 2026</aside>
 	mGBA 0.11.0
 </dt>
-<dd class="tl-future">
-	<p>Tentative release date of mGBA 0.11.0, which will contain many features, including features delayed from 0.10.0 and potentially including:</p>
+<dd>
+	<p>mGBA 0.11.0 is released, which will contains features such as:</p>
 	<ul>
 		<li>Custom borders</li>
 		<li>Expanded scripting support with overlay creation capability, per-script storage APIs and more</li>
@@ -316,8 +316,8 @@ While mGBA has only been out for a relatively short time, it has a long history.
 		<li>Lots of internal cleanup for making future maintenance easier</li>
 	</ul>
 </dd>
-<dt class="tl-future">
-	<aside class="tl-date">ETA Late 2026?</aside>
+<dt class="tl-future" id="IN+THE+FUTURE">
+	<aside class="tl-date">ETA Late 2027?</aside>
 	mGBA 0.12.0
 </dt>
 <dd class="tl-future">
@@ -330,7 +330,7 @@ While mGBA has only been out for a relatively short time, it has a long history.
 	</ul>
 </dd>
 <dt class="tl-future">
-	<aside class="tl-date">ETA Mid 2027?</aside>
+	<aside class="tl-date">ETA 2029?</aside>
 	mGBA 1.0.0
 </dt>
 <dd class="tl-future">
@@ -342,7 +342,7 @@ While mGBA has only been out for a relatively short time, it has a long history.
 	</ul>
 </dd>
 <dt class="tl-future">
-	<aside class="tl-date">ETA Early 2027?</aside>
+	<aside class="tl-date">ETA 2030?</aside>
 	mGBA 1.1.0
 </dt>
 <dd class="tl-future">
@@ -354,7 +354,7 @@ While mGBA has only been out for a relatively short time, it has a long history.
 	</ul>
 </dd>
 <dt class="tl-future">
-	<aside class="tl-date">ETA 2029?</aside>
+	<aside class="tl-date">ETA 2031?</aside>
 	medusa 2.0.0
 </dt>
 <dd class="tl-future">

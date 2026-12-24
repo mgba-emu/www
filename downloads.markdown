@@ -8,7 +8,7 @@ toc: true
 Current downloads
 -----------------
 
-{% assign tag = "0.10.5" -%}
+{% assign tag = "0.11.0" -%}
 The current release of mGBA is version {{tag}}.
 
 ### Desktop OS
@@ -16,15 +16,15 @@ The current release of mGBA is version {{tag}}.
 * [Windows (installer .exe)](https://github.com/mgba-emu/mgba/releases/download/{{tag}}/mGBA-{{tag}}-win32-installer.exe)
 * [Windows (64-bit, portable .7z archive)](https://github.com/mgba-emu/mgba/releases/download/{{tag}}/mGBA-{{tag}}-win64.7z)
 * [Windows (64-bit, installer .exe)](https://github.com/mgba-emu/mgba/releases/download/{{tag}}/mGBA-{{tag}}-win64-installer.exe)
-* [macOS (modern, 10.13+)](https://github.com/mgba-emu/mgba/releases/download/{{tag}}/mGBA-{{tag}}-macos.dmg)
-* [macOS (legacy, 10.9+)](https://github.com/mgba-emu/mgba/releases/download/{{tag}}/mGBA-{{tag}}-osx.dmg)
+* [macOS (10.13+)](https://github.com/mgba-emu/mgba/releases/download/{{tag}}/mGBA-{{tag}}-macos.dmg)
 * [Linux (AppImage, 64-bit)](https://github.com/mgba-emu/mgba/releases/download/{{tag}}/mGBA-{{tag}}-appimage-x64.appimage)
 * [Linux (AppImage, ARM64)](https://github.com/mgba-emu/mgba/releases/download/{{tag}}/mGBA-{{tag}}-appimage-arm64.appimage)
-* [Ubuntu (64-bit, 18.04)](https://github.com/mgba-emu/mgba/releases/download/{{tag}}/mGBA-{{tag}}-ubuntu64-bionic.tar.xz)
 * [Ubuntu (64-bit, 20.04)](https://github.com/mgba-emu/mgba/releases/download/{{tag}}/mGBA-{{tag}}-ubuntu64-focal.tar.xz)
 * [Ubuntu (64-bit, 22.04)](https://github.com/mgba-emu/mgba/releases/download/{{tag}}/mGBA-{{tag}}-ubuntu64-jammy.tar.xz)
 * [Ubuntu (64-bit, 24.04)](https://github.com/mgba-emu/mgba/releases/download/{{tag}}/mGBA-{{tag}}-ubuntu64-noble.tar.xz)
-* [Ubuntu (64-bit, 24.10)](https://github.com/mgba-emu/mgba/releases/download/{{tag}}/mGBA-{{tag}}-ubuntu64-oracular.tar.xz)
+* [Ubuntu (64-bit, 24.04)](https://github.com/mgba-emu/mgba/releases/download/{{tag}}/mGBA-{{tag}}-ubuntu64-noble.tar.xz)
+* [Ubuntu (64-bit, 26.04)](https://github.com/mgba-emu/mgba/releases/download/{{tag}}/mGBA-{{tag}}-ubuntu64-resolute.tar.xz)
+* [Ubuntu (64-bit, 26.10)](https://github.com/mgba-emu/mgba/releases/download/{{tag}}/mGBA-{{tag}}-ubuntu64-stonking.tar.xz)
 
 ### Homebrew
 * [Nintendo 3DS](https://github.com/mgba-emu/mgba/releases/download/{{tag}}/mGBA-{{tag}}-3ds.7z)
@@ -66,8 +66,7 @@ The list of builds is updated regularly, and contain a CHANGES file that lists a
 * [Windows (installer .exe)](https://s3.amazonaws.com/mgba/mGBA-build-installer-latest-win32.exe)
 * [Windows (64-bit, portable .7z archive)](https://s3.amazonaws.com/mgba/mGBA-build-latest-win64.7z)
 * [Windows (64-bit, installer .exe)](https://s3.amazonaws.com/mgba/mGBA-build-installer-latest-win64.exe)
-* [macOS (modern, 10.13+)](https://s3.amazonaws.com/mgba/mGBA-build-latest-macos.dmg)
-* [macOS (legacy, 10.9+)](https://s3.amazonaws.com/mgba/mGBA-build-latest-osx.dmg)
+* [macOS (10.13+)](https://s3.amazonaws.com/mgba/mGBA-build-latest-macos.dmg)
 * [Linux (AppImage, 64-bit)](https://s3.amazonaws.com/mgba/mGBA-build-latest-appimage-x64.appimage)
 * [Linux (AppImage, ARM64)](https://s3.amazonaws.com/mgba/mGBA-build-latest-appimage-arm64.appimage)
 * [Ubuntu (64-bit, 20.04)](https://s3.amazonaws.com/mgba/mGBA-build-latest-ubuntu64-focal.tar.xz)

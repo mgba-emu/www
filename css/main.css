@@ -1,13 +1,14 @@
+/* vim: et:ts=2:sw=2 */
 /* Base */
 /* ----------------------------------------------------------*/
 
 @import url(https://fonts.googleapis.com/css?family=Source+Sans+Pro:400,600,700,400italic);
 
 @font-face {
-    font-family: 'Dusty';
-    src: url('/resources/dusty-webfont.woff') format('woff');
-    font-weight: normal;
-    font-style: normal;
+  font-family: 'Dusty';
+  src: url('/resources/dusty-webfont.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
 }
 
 * {
@@ -350,12 +351,12 @@ strong {
 }
 
 .post-content dd {
-	padding: 1px 10px 8px 20px;
+  padding: 1px 10px 8px 20px;
 }
 
 .post-content dt {
-	font-weight: 600;
-	padding: 0px 10px 2px 0px;
+  font-weight: 600;
+  padding: 0px 10px 2px 0px;
 }
 
 .post-content ul,
@@ -390,55 +391,55 @@ strong {
 }
 
 .timeline {
-	margin-left: 7em;
+  margin-left: 7em;
 }
 
 .timeline .tl-date {
-	position: relative;
-	left: -9.5em;
-	display: block;
-	width: 8em;
-	height: 0;
-	text-align: right;
+  position: relative;
+  left: -9.5em;
+  display: block;
+  width: 8em;
+  height: 0;
+  text-align: right;
 }
 
 .timeline dd {
-	border-left: 1px solid white;
-	padding: 2px 10px 10px 14px;
+  border-left: 1px solid white;
+  padding: 2px 10px 10px 14px;
 }
 
 .timeline dt {
-	border-left: 6px solid white;
-	font-weight: 700;
-	padding: 1px 10px 2px 9px;
+  border-left: 6px solid white;
+  font-weight: 700;
+  padding: 1px 10px 2px 9px;
 }
 
 .timeline dt + dt {
-	margin-top: 1px;
+  margin-top: 1px;
 }
 
 .timeline .tl-prehistory {
-	border-left-color: rgba(255, 255, 255, 0.2);
+  border-left-color: rgba(255, 255, 255, 0.2);
 }
 
 .timeline .tl-old {
-	border-left-color: rgba(255, 255, 255, 0.5);
+  border-left-color: rgba(255, 255, 255, 0.5);
 }
 
 .timeline .tl-future {
-	border-left-color: rgba(255, 90, 120, 0.8);
+  border-left-color: rgba(255, 90, 120, 0.8);
 }
 
 .timeline p:not(:first-child) {
-	margin-top: 0.8em;
+  margin-top: 0.8em;
 }
 
 .timeline dd.tl-prehistory, .timeline dd.tl-old {
-	border-left-style: dashed;
+  border-left-style: dashed;
 }
 
 .timeline dd.tl-future {
-	border-left-style: dotted;
+  border-left-style: dotted;
 }
 
 /* terminal */
@@ -476,6 +477,10 @@ strong {
   max-width: min(720px, 100% - 8px);
 }
 
+.gallery img.shadowed, .gallery picture.shadowed {
+  margin: -10px -25px;
+}
+
 .gallery-caption {
   display: block;
   margin-top: -20px;
@@ -489,7 +494,7 @@ strong {
   margin-bottom: 10px;
 }
 
-.inline-gallery img {
+.inline-gallery img, .inline-gallery video {
   display: block;
   margin: auto;
   width: 100%;
@@ -528,11 +533,15 @@ strong {
   display: block table;
 }
 
-.article-aside img {
+.article-aside img, .article-aside video {
   max-width: 100%;
   display: block;
   margin: auto;
   margin-bottom: 8px;
+}
+
+.article-aside.narrow {
+  max-width: 25%;
 }
 
 .youtube {
@@ -734,8 +743,8 @@ table.memory-domains td, table.register-list td {
 }
 
 .function-overload {
-	display: block;
-	margin-left: 1.5em;
+  display: block;
+  margin-left: 1.5em;
 }
 
 /* Syntax highlighting styles */
@@ -855,7 +864,7 @@ body {
 }
 
 .site-title {
-	font-size: 60px;
+  font-size: 60px;
 }
 
 .home .hero-big, .article-aside {
@@ -880,7 +889,7 @@ body {
 @media print {
 
 #site-header, #footer-links {
-	display: none;
+  display: none;
 }
 
 html, body {
