@@ -21,7 +21,7 @@ layout: default
 		{% if download.platforms[platname] %}
 			{% if download.platforms[platname].debug %}{% assign symbols = true %}{% endif %}
             <li class="download-platform">
-				<a href="https://s3.amazonaws.com/mgba/{{ download.platforms[platname].name }}" rel="nofollow">{{ platform[1].readable }}</a> <span class="download-size">({{ download.platforms[platname].size | divided_by: 100000 | divided_by: 10.0 }} MB)</span>
+				<a href="{{ site.bucket }}/{{ download.platforms[platname].name }}" rel="nofollow">{{ platform[1].readable }}</a> <span class="download-size">({{ download.platforms[platname].size | divided_by: 100000 | divided_by: 10.0 }} MB)</span>
             </li>
 		{% endif %}
 		{% endfor %}
@@ -33,7 +33,7 @@ layout: default
 		{%- assign platname = platform[0] -%}
 		{% if download.platforms[platname] and download.platforms[platname].debug %}
             <li class="download-platform">
-				<a href="https://s3.amazonaws.com/mgba/{{ download.platforms[platname].debug.name }}" rel="nofollow">{{ platform[1].readable }}</a> <span class="download-size">({{ download.platforms[platname].debug.size | divided_by: 100000 | divided_by: 10.0 }} MB)</span>
+				<a href="{{ site.bucket }}/{{ download.platforms[platname].debug.name }}" rel="nofollow">{{ platform[1].readable }}</a> <span class="download-size">({{ download.platforms[platname].debug.size | divided_by: 100000 | divided_by: 10.0 }} MB)</span>
             </li>
 		{% endif %}
 		{% endfor %}

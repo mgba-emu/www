@@ -62,29 +62,29 @@ Development builds are available for Windows, macOS, Ubuntu, and as homebrew for
 The list of builds is updated regularly, and contain a CHANGES file that lists all of the user-facing changes since the previous release.
 
 ### Desktop OS
-* [Windows (portable .7z archive)](https://s3.amazonaws.com/mgba/mGBA-build-latest-win32.7z)
-* [Windows (installer .exe)](https://s3.amazonaws.com/mgba/mGBA-build-installer-latest-win32.exe)
-* [Windows (64-bit, portable .7z archive)](https://s3.amazonaws.com/mgba/mGBA-build-latest-win64.7z)
-* [Windows (64-bit, installer .exe)](https://s3.amazonaws.com/mgba/mGBA-build-installer-latest-win64.exe)
-* [macOS (10.13+)](https://s3.amazonaws.com/mgba/mGBA-build-latest-macos.dmg)
-* [Linux (AppImage, 64-bit)](https://s3.amazonaws.com/mgba/mGBA-build-latest-appimage-x64.appimage)
-* [Linux (AppImage, ARM64)](https://s3.amazonaws.com/mgba/mGBA-build-latest-appimage-arm64.appimage)
-* [Ubuntu (64-bit, 20.04)](https://s3.amazonaws.com/mgba/mGBA-build-latest-ubuntu64-focal.tar.xz)
-* [Ubuntu (64-bit, 22.04)](https://s3.amazonaws.com/mgba/mGBA-build-latest-ubuntu64-jammy.tar.xz)
-* [Ubuntu (64-bit, 24.04)](https://s3.amazonaws.com/mgba/mGBA-build-latest-ubuntu64-noble.tar.xz)
-* [Ubuntu (64-bit, 26.04)](https://s3.amazonaws.com/mgba/mGBA-build-latest-ubuntu64-resolute.tar.xz)
-* [Ubuntu (64-bit, 26.10)](https://s3.amazonaws.com/mgba/mGBA-build-latest-ubuntu64-stonking.tar.xz)
+* [Windows (portable .7z archive)]({{ site.bucket }}/mGBA-build-latest-win32.7z)
+* [Windows (installer .exe)]({{ site.bucket }}/mGBA-build-installer-latest-win32.exe)
+* [Windows (64-bit, portable .7z archive)]({{ site.bucket }}/mGBA-build-latest-win64.7z)
+* [Windows (64-bit, installer .exe)]({{ site.bucket }}/mGBA-build-installer-latest-win64.exe)
+* [macOS (10.13+)]({{ site.bucket }}/mGBA-build-latest-macos.dmg)
+* [Linux (AppImage, 64-bit)]({{ site.bucket }}/mGBA-build-latest-appimage-x64.appimage)
+* [Linux (AppImage, ARM64)]({{ site.bucket }}/mGBA-build-latest-appimage-arm64.appimage)
+* [Ubuntu (64-bit, 20.04)]({{ site.bucket }}/mGBA-build-latest-ubuntu64-focal.tar.xz)
+* [Ubuntu (64-bit, 22.04)]({{ site.bucket }}/mGBA-build-latest-ubuntu64-jammy.tar.xz)
+* [Ubuntu (64-bit, 24.04)]({{ site.bucket }}/mGBA-build-latest-ubuntu64-noble.tar.xz)
+* [Ubuntu (64-bit, 26.04)]({{ site.bucket }}/mGBA-build-latest-ubuntu64-resolute.tar.xz)
+* [Ubuntu (64-bit, 26.10)]({{ site.bucket }}/mGBA-build-latest-ubuntu64-stonking.tar.xz)
 
 ### Homebrew
-* [Nintendo 3DS](https://s3.amazonaws.com/mgba/mGBA-build-latest-3ds.7z)
-* [Nintendo Switch](https://s3.amazonaws.com/mgba/mGBA-build-latest-switch.7z)
-* [Wii](https://s3.amazonaws.com/mgba/mGBA-build-latest-wii.7z)
-* [PlayStation Vita](https://s3.amazonaws.com/mgba/mGBA-build-latest-vita.7z)
+* [Nintendo 3DS]({{ site.bucket }}/mGBA-build-latest-3ds.7z)
+* [Nintendo Switch]({{ site.bucket }}/mGBA-build-latest-switch.7z)
+* [Wii]({{ site.bucket }}/mGBA-build-latest-wii.7z)
+* [PlayStation Vita]({{ site.bucket }}/mGBA-build-latest-vita.7z)
 
 ### medusa
-* [Windows](https://s3.amazonaws.com/mgba/medusa-build-latest-win64.7z)
-* [macOS](https://s3.amazonaws.com/mgba/medusa-build-latest-osx.tar.xz)
-* [Ubuntu (64-bit, 16.04)](https://s3.amazonaws.com/mgba/medusa-build-latest-ubuntu64-xenial.tar.xz)
+* [Windows]({{ site.bucket }}/medusa-build-latest-win64.7z)
+* [macOS]({{ site.bucket }}/medusa-build-latest-osx.tar.xz)
+* [Ubuntu (64-bit, 16.04)]({{ site.bucket }}/medusa-build-latest-ubuntu64-xenial.tar.xz)
 
 Older builds are also available for [mGBA]({{ site.baseurl }}/builds/1/) and [medusa]({{ site.baseurl }}/builds/medusa/1/).
 Previously, only [nightly builds]({{ site.baseurl }}/nightlies/1/) were provided.

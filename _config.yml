@@ -6,6 +6,7 @@ baseurl: ""
 url: "https://mgba.io"
 github_username:  mgba-emu
 exclude: ['Gemfile.lock', 'Gemfile']
+bucket: https://f001.backblazeb2.com/file/mgba-dl
 
 nav:
  - title: Downloads
